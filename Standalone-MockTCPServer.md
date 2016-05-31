@@ -1,4 +1,4 @@
-The Standalone MockTCPServer offers identical functionality to the in-process component, with the advantage of packaging MockTCPServer in one, easily to deploy, executable JAR file.
+The Standalone MockTCPServer offers identical functionality to the in-process component, with the advantage of packaging MockTCPServer in one, easily to deploy, executable JAR file. This allows the Standalone MockTCPServer to be used for "black-box" testing environments, even when the source code being tested is not available. 
 
 Download the Standalone MockTCPServer from [here](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22MockTCPServer-Standalone%22) and execute it at the command line (change the version number to represent the version you are using):
 
